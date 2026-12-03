@@ -1,11 +1,11 @@
 {
-  "day": "2026-12-02",
+  "day": "2026-12-03",
   "timeZone": "America/New_York",
   "quote": {
-    "id": "death-of-another",
-    "text": "Why did nature not ordain that one animal should not live by the death of another?",
-    "section": "1219",
-    "topic": "Nature",
-    "source": "https://www.gutenberg.org/cache/epub/5000/pg5000-images.html#id05134"
+    "id": "clay-and-fire",
+    "text": "A vase of unbaked clay, when broken, may be remoulded, but not a baked one.",
+    "section": "1321",
+    "topic": "A simile",
+    "source": "https://www.gutenberg.org/cache/epub/5000/pg5000-images.html#id05840"
   }
 }
