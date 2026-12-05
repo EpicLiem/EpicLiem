@@ -1,11 +1,11 @@
 {
-  "day": "2026-12-04",
+  "day": "2026-12-05",
   "timeZone": "America/New_York",
   "quote": {
-    "id": "bald-fortune",
-    "text": "When Fortune comes, seize her in front with a sure hand, because behind she is bald.",
-    "section": "1177",
-    "topic": "Fortune",
-    "source": "https://www.gutenberg.org/cache/epub/5000/pg5000-images.html#id04985"
+    "id": "nothing-between-times",
+    "text": "With regard to time, nothingness lies between the past and the future, and has nothing to do with the present, and as to its nature it is to be classed among things impossible: hence, from what has been said, it has no existence; because where there is nothing there would necessarily be a vacuum.",
+    "section": "1216",
+    "topic": "Nothingness",
+    "source": "https://www.gutenberg.org/cache/epub/5000/pg5000-images.html#id05120"
   }
 }
