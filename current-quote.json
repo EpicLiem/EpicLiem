@@ -1,11 +1,11 @@
 {
-  "day": "2026-12-16",
+  "day": "2026-12-17",
   "timeZone": "America/New_York",
   "quote": {
-    "id": "colour-in-a-shadow",
-    "text": "A shadow is always affected by the colour of the surface on which it is cast.",
-    "section": "265",
-    "topic": "Light and shadow",
-    "source": "https://www.gutenberg.org/cache/epub/5000/pg5000-images.html#id01041"
+    "id": "walnut-in-may",
+    "text": "Young plants have more transparent leaves and a more lustrous bark than old ones; and particularly the walnut is lighter coloured in May than in September.",
+    "section": "421",
+    "topic": "Nature",
+    "source": "https://www.gutenberg.org/cache/epub/5000/pg5000-images.html#id01667"
   }
 }
